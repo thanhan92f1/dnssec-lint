@@ -6,6 +6,8 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-27
+
 ### Added
 
 - `Check` library entry point and `dnssec-lint` command.
@@ -24,3 +26,8 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Consistency of DNSKEY, SOA serial, NS, NSEC3PARAM, CDS and CDNSKEY across
   servers; CDS/CDNSKEY reporting (RFC 7344, RFC 8078, RFC 9615).
 - Text and JSON output, exit codes by severity, `--fail-on`.
+- Release workflow publishing binaries for linux, darwin (amd64, arm64) and
+  windows (amd64) with SHA256SUMS.
+
+[Unreleased]: https://github.com/thanhan92f1/dnssec-lint/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/thanhan92f1/dnssec-lint/releases/tag/v0.1.0
