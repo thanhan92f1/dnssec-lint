@@ -1,0 +1,6 @@
+/dist/
+/dnssec-lint
+/dnssec-lint.exe
+*.test
+*.out
+coverage.txt
