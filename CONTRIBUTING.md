@@ -28,5 +28,5 @@ skipped, not failed.
 
 ## Pull requests
 
-CI must be green (vet, golangci-lint, tests on Linux/macOS/Windows with Go
+CI must be green (vet, golangci-lint, tests on Linux/Windows with Go
 1.22, 1.23 and stable, gitleaks). Update `CHANGELOG.md` under "Unreleased".
